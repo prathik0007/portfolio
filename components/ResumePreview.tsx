@@ -11,8 +11,8 @@ export default function ResumePreview() {
           <Image
             src={portfolio.resumePreviewImagePath}
             alt={`Resume preview for ${portfolio.name}`}
-            width={1700}
-            height={2200}
+            width={1786}
+            height={2526}
             className="w-full h-auto object-contain block"
             priority
           />
