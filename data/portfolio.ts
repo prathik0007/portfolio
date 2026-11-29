@@ -73,8 +73,8 @@ export const portfolio = {
 
   // Files
   resumeFileName: "Prathik-Resume-2026.pdf",
-  resumePdfPath: "/resume/Prathik-Resume-2026.pdf",
-  resumePreviewImagePath: "/resume/resume-preview.png",
+  resumePdfPath: "/resume/Prathik-Resume-2026.pdf?v=20261129",
+  resumePreviewImagePath: "/resume/resume-preview.png?v=20261129",
   profileImagePath: "/images/prathik.jpg",
 
   // Footer

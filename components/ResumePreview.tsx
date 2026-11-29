@@ -15,6 +15,7 @@ export default function ResumePreview() {
             height={2526}
             className="w-full h-auto object-contain block"
             priority
+            unoptimized
           />
         </div>
       </div>
